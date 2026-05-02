@@ -1,0 +1,245 @@
+body {
+    font-family: Helvetica, sans-serif, Arial;
+    background-color: #fff;
+    user-select: none;
+}
+nav {
+    position: relative;
+    background-color: #fff;
+    color: #26282a;
+    line-height: 84px;
+    padding-left: 50px;
+    padding-right: 50px;
+    height: 84px;
+    background-color: #fff;
+    display: flex;
+    justify-content: space-between;
+}
+nav div svg {
+    margin-top: 20px;
+    width: 100px;
+    height: 40px;
+}
+nav div p {
+    font-size: 13px;
+    color: #39f;
+}
+.position-relative {
+    position: relative;
+}
+.flex{
+    display: flex;
+}
+.justify-between {
+    justify-content: space-between;
+}
+.ddddf252af {
+    background-color: #f3f7f9;
+    height: 1024px;
+    width: 100%;
+    background-color: #f3f7f9;
+    position: absolute;
+}
+.fgd45gsghaa{
+    max-width: 1050px;
+    display: block;
+    margin: auto;
+}
+.aol-fgd45gsghaa {
+    display: block;
+    margin-left: auto;
+    margin-right: 20px;
+    margin-top: 20px;
+    box-sizing: border-box;
+    background-color: #fff;
+    color: #26282a;
+    box-shadow: 0 2px 4px 0 rgb(0 0 0 / 30%);
+    width: 360px;
+    right: 0;
+    min-height: 520px;
+    z-index: 1;
+    padding: 28px 5px;
+    padding-bottom: 10px;
+    border: 1px solid transparent;
+    border-top: 1px solid #f1f1f5;
+}
+.aol-fgd45gsghaa div svg {
+    display: block;
+    margin: auto;
+}
+.signin{
+    display: block;
+    margin-top: 20px;
+    font-size: 21px;
+    font-weight: 600;
+    letter-spacing: -.2px;
+    text-align: center;
+    line-height: 1.35294rem;
+}
+.g345ynmklwss22{
+    margin-top: 60px;
+    padding: 0px 25px;
+}
+.next{
+    cursor: pointer;
+    margin-top: 1.41176rem;
+    font-size: 18px;
+    font-weight: 500;
+    min-height: 2.35294rem;
+    padding: 0.64706rem 0;
+    line-height: 1rem;
+    color: #fff;
+    background: #39f;
+    border: 1px solid #39f;
+    width: 100%;
+    text-align: center;
+    border-radius: 0.11765rem;
+}
+.text-below-button {
+    margin-top: 10px;
+}
+.text-below-button p, .text-below-button label {
+    color: #39f;
+    font-size: 15px;
+    letter-spacing: -.1px;
+    cursor: pointer;
+}
+.forgoten{
+    user-select: none;
+    color: #39f;
+    text-align: center;
+    margin-top: 2rem;
+    font-size: 14px;
+}
+.create-account{
+    font-size: 18px;
+    font-weight: 500;
+    min-height: 2.35294rem;
+    padding: 0.64706rem 0;
+    line-height: 1rem;
+    color: #39f;
+    background: 0 0;
+    border: 1px solid #39f;
+    text-align: center;
+    margin-top: 140px;
+    width: 100%;
+}
+.input {
+    padding-right: 30px;
+    border: 0;
+    margin: 0;
+    margin-top: 0.41176rem;
+    font-size: 18px;
+    height: 1.88235rem;
+    border-bottom: 0.05882rem solid #b9bdc5;
+    box-shadow: none;
+    width: 100%;
+}
+.input::placeholder{
+    color: #fff;
+}
+.input:focus {
+    border-bottom: 0.05882rem solid #1476d9;
+}
+.input-label {
+    color: #999;
+    font-size: 18px;
+    letter-spacing: -.1px;
+    font-weight: 400;
+    position: absolute;
+    pointer-events: none;
+    left: 0;
+    top: 0.70588rem;
+    transition: .2s ease all;
+    margin-top: 0;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    overflow: hidden;
+    max-width: 100%;
+}
+.input:focus~.input-label, .input:not(:placeholder-shown) ~ .input-label {
+    top: -0.87059rem;
+    font-size: 14px;
+    letter-spacing: -.1px;
+    color: #262626;
+}
+footer {
+    user-select: none;
+    text-align: center;
+    padding: 6px 0;
+    font-size: .58824em;
+    position: fixed;
+    bottom: 0;
+    color: #39f;
+    background-color: #fff;
+    z-index: 1;
+    width: 100%;
+}
+.lg-none{
+    display: none;
+}
+.emailaddress{
+    margin-top: 20px;
+    text-align: center;
+}
+.finishsignin{
+    text-align: center;
+    font-size: 15px;
+    margin-top: 10px;
+}
+.eye-svg{
+    width: 17px;
+    height: 17px;
+    cursor: pointer;
+    position: absolute;
+    right: 5px;
+    top: 10px;
+}
+.eye-open{
+    display: none;
+}
+@media screen and (max-width:500px) {
+    .g345ynmklwss22{
+        margin-top: 120px;
+    }
+    nav, footer, .sm-none {
+        display: none;
+    }
+    .lg-none{
+        display: block;
+    }
+    .aol-fgd45gsghaa {
+        width: 100%;
+        min-height: 100%;
+        margin: 0;
+        box-shadow: none;
+    }
+    .signin{
+        font-size: 24px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .create-account{
+        margin-top: 7.88235rem;
+    }
+    .next, .create-account{
+        font-size: 18px;
+        font-weight: 500;
+        min-height: 50px;
+        padding: 0.64706rem 0;
+        line-height: 1rem;
+    }
+    .input{
+        font-size: 18px;
+    }
+    .input-label {
+        font-size: 18px;
+    }
+    .input:focus~.input-label, .input:not(:placeholder-shown) ~ .input-label {
+        font-size: 14px;
+        top: -0.87059rem;
+    }
+    .ddddf252af{
+        background-color: #fff;
+    }
+}

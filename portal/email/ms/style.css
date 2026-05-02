@@ -1,0 +1,181 @@
+html {
+    font-family: "Segoe UI Webfont",-apple-system,"Helvetica Neue","Lucida Grande","Roboto","Ebrima","Nirmala UI","Gadugi","Segoe Xbox Symbol","Segoe UI Symbol","Meiryo UI","Khmer UI","Tunga","Lao UI","Raavi","Iskoola Pota","Latha","Leelawadee","Microsoft YaHei UI","Microsoft JhengHei UI","Malgun Gothic","Estrangelo Edessa","Microsoft Himalaya","Microsoft New Tai Lue","Microsoft PhagsPa","Microsoft Tai Le","Microsoft Yi Baiti","Mongolian Baiti","MV Boli","Myanmar Text","Cambria Math";
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background: #f2f2f2;
+}
+.flex{
+    display: flex;
+}
+.wrapper{
+    background-image: url(https://aadcdn.msftauth.net/shared/1.0/content/images/backgrounds/2_bc3d32a696895f78c19df6c717586a5d.svg);
+    background-repeat: no-repeat,no-repeat;
+    background-position: center center,center center;
+    background-size: cover,cover;
+
+    position: fixed;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+.ddddf252af{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.fgd45gsghaa{
+    max-width: 440px;
+    min-width: 440px;
+    padding: 44px;
+    background-color: #fff;
+    -webkit-box-shadow: 0 2px 6px rgb(0 0 0 / 20%);
+    -moz-box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    box-shadow: 0 2px 6px rgb(0 0 0 / 20%);
+    min-height: 338px;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+.second-fgd45gsghaa{
+    padding: 12px 44px;
+    cursor: pointer;
+    background-color: #fff;
+    -webkit-box-shadow: 0 2px 6px rgb(0 0 0 / 20%);
+    -moz-box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    box-shadow: 0 2px 6px rgb(0 0 0 / 20%);
+}
+.signin{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #1b1b1b;
+    font-size: 1.5rem;
+    margin-top: 16px;
+    margin-bottom: 12px;
+    font-weight: 600;
+    line-height: 1.75rem;
+}
+.input{
+    padding: 4px 8px;
+    border-style: solid;
+    border-width: 2px;
+    border-color: rgba(0,0,0,0.4);
+    background-color: rgba(255,255,255,0.4);
+    height: 32px;
+    height: 2rem;
+    padding: 6px 10px;
+    border-width: 1px;
+    border-color: #666;
+    border-color: rgba(0,0,0,0.6);
+    height: 36px;
+    outline: none;
+    border-radius: 0;
+    -webkit-border-radius: 0;
+    background-color: transparent;
+    border-top-width: 0;
+    border-left-width: 0;
+    border-right-width: 0;
+    padding-left: 0;
+    width: 100%;
+}
+.input::placeholder{
+    color: #828282;
+}
+.noaccount{
+    margin-bottom: 16px;
+    color: #1b1b1b;
+    font-size: .8125rem;
+}
+.createone{
+    cursor: pointer;
+    user-select: none;
+    color: #0067b8;
+    font-size: .8125rem;
+}
+.back{
+    display: inline-block;
+    min-width: 100px;
+    padding: 4px 12px 4px 12px;
+    margin-top: 4px;
+    margin-bottom: 4px;
+    position: relative;
+    max-width: 100%;
+    text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    vertical-align: middle;
+    text-overflow: ellipsis;
+    touch-action: manipulation;
+    color: #000;
+    border-style: solid;
+    border-width: 2px;
+    border-color: transparent;
+    min-height: 32px;
+    border: none;
+    background-color: #ccc;
+    background-color: rgba(0,0,0,0.2);
+    min-width: 108px;
+    line-height: normal;
+    margin-top: 0;
+    margin-bottom: 0;
+    display: block;
+    margin-right: 10px;
+    width: 108px;
+}
+.next {
+    cursor: pointer;
+    user-select: none;
+    color: #fff;
+    text-align: center;
+    border-color: #0067b8;
+    background-color: #0067b8;
+    display: block;
+    width: 108px;
+    min-height: 32px;
+}
+.siginoptions{
+    color: #1b1b1b;
+    font-size: 15px;
+    padding: 5px 0 0 10px;
+}
+.email{
+    margin: 10px 0 0 0;
+}
+
+@media screen and (max-width:600px) {
+    html, .wrapper {
+        background-color: #fff;
+        background-image: none;
+    }
+    .ddddf252af{
+        position: relative;
+        top: 0;
+        left: 0;
+        transform: translate(0);
+    }
+    .fgd45gsghaa {
+        padding: 24px;
+        max-width: 440px;
+        min-width: 90px;
+        display: block;
+        margin: auto;
+        -webkit-box-shadow: none;
+        -moz-box-shadow: none;
+        box-shadow: none;
+    }
+    .second-fgd45gsghaa{
+        padding: 24px;
+        max-width: 390px;
+        display: block;
+        margin: auto;
+        -webkit-box-shadow: none;
+        -moz-box-shadow: none;
+        box-shadow: none;
+        padding: 8px 24px;
+        border: 1px solid #000;
+    }
+    .second-ddddf252af{
+        padding: 20px;
+    }
+}
